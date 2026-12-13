@@ -1,0 +1,18 @@
+import java.util.LinkedList;
+
+public class ServicePoint {
+
+    private LinkedList<Customer> queue = new LinkedList<>();
+
+    public void addToQueueue(Customer customer) {
+        queue.addFirst(customer);
+    }
+
+    public Customer removeFromQueueue() {
+        return queue.removeLast();
+    }
+
+    public boolean isEmpty() {
+        return queue.isEmpty();
+    }
+}
